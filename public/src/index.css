@@ -1,0 +1,62 @@
+/* Importación de fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Variables CSS para colores y otros valores reutilizables */
+:root {
+  --primary-color: #0077ff;
+  --secondary-color: #f0f0f0;
+  --dark-color: #333;
+  --light-color: #f9f9f9;
+  --success-color: #28a745;
+  --error-color: #dc3545;
+}
+
+/* Reset básico de CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos base para el body */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: var(--dark-color);
+  background-color: white;
+}
+
+/* Estilos para enlaces */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Estilos para listas */
+ul {
+  list-style: none;
+}
+
+/* Estilos para imágenes */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Estilos para botones */
+button {
+  font-family: inherit;
+}
+
+/* Contenedor principal para limitar el ancho y centrar el contenido */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Estilos para el contenido principal, considerando el espacio para header y footer */
+main {
+  min-height: calc(100vh - 80px - 200px); /* Altura mínima considerando header y footer */
+}
